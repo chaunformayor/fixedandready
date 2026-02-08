@@ -1,11 +1,13 @@
 {
   "version": 2,
+  "buildCommand": "",
   "builds": [
     {
       "src": "dist/index.js",
       "use": "@vercel/node",
       "config": {
-        "includeFiles": "dist/**"
+        "includeFiles": "dist/**",
+        "zeroConfig": true
       }
     }
   ],
